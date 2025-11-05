@@ -16,7 +16,9 @@
     },
     "android": {
       "package": "com.yourname.counterapp",
-      "permissions": []
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "plugins": [
       [
@@ -26,6 +28,11 @@
         }
       ],
       "expo-asset"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d325e568-7f01-40b1-b337-9dfe32a2bc9c"
+      }
+    }
   }
 }
